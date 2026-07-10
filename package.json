@@ -1,0 +1,43 @@
+{
+  "name": "protofit",
+  "version": "0.1.0",
+  "description": "AI-client friendly spec center for migrating frontend prototypes into production-ready projects.",
+  "license": "MIT",
+  "type": "commonjs",
+  "keywords": [
+    "ai",
+    "frontend",
+    "prototype",
+    "migration",
+    "cursor",
+    "claude-code",
+    "codex",
+    "skills"
+  ],
+  "bin": {
+    "protofit": "bin/protofit.js"
+  },
+  "files": [
+    "bin",
+    "templates/protofit",
+    "templates/skills",
+    "schemas",
+    "docs",
+    "examples",
+    "README.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "check": "node bin/protofit.js --help",
+    "pack:check": "npm pack --dry-run --cache ./.npm-cache",
+    "prepublishOnly": "npm run check && npm run pack:check"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

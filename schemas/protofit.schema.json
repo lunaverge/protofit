@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProtoFit Config",
+  "type": "object",
+  "required": ["version", "status"],
+  "properties": {
+    "version": {
+      "type": "integer"
+    },
+    "status": {
+      "type": "object",
+      "required": ["initialized", "scanned"],
+      "properties": {
+        "initialized": { "type": "boolean" },
+        "scanned": { "type": "boolean" },
+        "forbid_bypassing_api_wrapper": { "type": "boolean" }
+      }
+    }
+  }
+}
